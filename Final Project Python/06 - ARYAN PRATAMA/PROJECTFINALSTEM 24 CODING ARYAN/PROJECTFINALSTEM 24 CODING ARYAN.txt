@@ -1,0 +1,37 @@
+print("=== AGRI SUCCESS ===")
+print(" MONITORING HASIL PERTANIAN")
+
+while True:
+    print("\n--- INPUT DATA PANEN ---")
+
+nama_tanaman = input("pohon apel: ")
+jumlah_buah = int(input("50(kg): "))
+target_hasil_panen = int(input("150(kg): "))
+
+print("\n--- HASIL PENILAIAN ---")
+
+if julah >= target:
+    print("STATUS: BERHASIL")
+    print("Panen apel mencapai target!")
+
+elif jumlah >= target * 0.8:
+        print("STATUS: CUKUP BERHASIL")
+        print("Panen apel hampir mencapai target.")
+ 
+ else:
+    print("STATUS: TIDAK BERHASIL")
+    print("Hasil panen apel masih kurang.")
+
+print("\n--- LAPORAN HASIL PANEN ---")
+print("Nama petani":, Aryan)
+print("Jumlah panen:", 50, "kg")
+print("Target panen:", 150,"kg")
+
+ulang = input("\ninput panen lagi? (ya/tidak): ")
+if ulang.lower() != "ya":
+    break
+
+print("\nTerima kasih telah menggunakan")
+print("         AGRI SUCCESS!")
+    
+    

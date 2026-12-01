@@ -1,0 +1,25 @@
+PROJECT: HARVESTLY - CROP YIELD & REVENUE TRACKER
+STUDENT: Muhammad Gilang Fadhil Wicaksana
+THEME: Agriculture
+PROBLEM: Petani sulit mencatat hasil panen dan menghitung pendapatan dari beberapa jenis tanaman secara manual.
+GOAL: Membantu petani mencatat hasil panen (kg) dan harga jual per kg, lalu menghitung pendapatan tiap tanaman dan total pendapatan secara otomatis.
+
+HOW TO RUN:
+1. Install Python.
+2. Open project folder in VS Code.
+3. If needed: python -m pip install -r requirements.txt
+4. Run: python main.py
+
+MAIN FEATURES:
+1. Menambah data panen dengan nama tanaman, berat panen (kg), dan harga per kg (Rp).
+2. Menghitung pendapatan tiap tanaman secara otomatis (berat x harga).
+3. Tabel daftar panen (Treeview) yang menampilkan nama, berat, harga, dan pendapatan.
+4. Total pendapatan yang diperbarui otomatis setiap data ditambah atau dihapus.
+5. Tombol Delete untuk menghapus data yang dipilih, serta pesan peringatan jika input tidak valid.
+
+INPUT -> PROCESS -> OUTPUT:
+Input: Nama tanaman, berat panen (kg), harga per kg (Rp), dan data yang dipilih di tabel.
+Process: Memeriksa input (tidak kosong dan lebih dari 0), mengalikan berat dengan harga, menyimpan data, lalu menjumlahkan seluruh pendapatan.
+Output: Tabel daftar panen beserta pendapatan tiap tanaman dan total pendapatan (Rp).
+
+NOTES: Dibuat dengan Tkinter (Entry, Treeview, Button), messagebox untuk peringatan, dan f-string untuk format angka. Contoh: Jagung 50 kg x Rp5.000 = Rp250.000.

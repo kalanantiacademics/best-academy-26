@@ -1,0 +1,24 @@
+PROJECT: PANENSORT – APLIKASI PENGELOMPOKAN KUALITAS HASIL PANEN
+STUDENT: Rajendra Rifqi Rabbani
+THEME: Agriculture
+PROBLEM: Petani kesulitan memisahkan hasil panen berdasarkan kualitas sehingga sulit menentukan hasil panen yang akan dijual.
+GOAL: Mengelompokkan hasil panen berdasarkan kualitas A, B, dan C, lalu menampilkan jumlah dan persentase tiap kualitas.
+
+HOW TO RUN:
+1. Install Python.
+2. Open project folder in VS Code.
+3. If needed: python -m pip install -r requirements.txt
+4. Run: python main.py
+
+MAIN FEATURES:
+1. Input nama hasil panen dan jumlah hasil panen (kg).
+2. Pilihan kualitas A, B, atau C menggunakan Radiobutton.
+3. Tombol Tambahkan Data dan tombol Reset Data.
+4. Menampilkan riwayat data, jumlah tiap kualitas, total, dan persentasenya.
+
+INPUT -> PROCESS -> OUTPUT:
+Input: Nama hasil panen, jumlah (kg), dan pilihan kualitas (A/B/C).
+Process: Menambahkan jumlah ke kualitas yang dipilih, menjumlahkan total, lalu menghitung persentase tiap kualitas.
+Output: Daftar riwayat input, jumlah per kualitas (kg), total, dan persentase tiap kualitas.
+
+NOTES: Contoh: 100 kg tomat -> Kualitas A: 50 kg (50%), B: 30 kg (30%), C: 20 kg (20%). Dibuat dengan Tkinter (Entry, Radiobutton, Button, Listbox).

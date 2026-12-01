@@ -1,0 +1,24 @@
+PROJECT: JUAL PANEN – PENGHITUNG HASIL PENJUALAN PANEN
+STUDENT: Aura Latisha Wilda
+THEME: Agriculture
+PROBLEM: Pengguna sulit mengetahui berapa uang yang diperoleh dari penjualan beberapa jenis hasil panen.
+GOAL: Menghitung pendapatan dari hasil panen yang dijual secara otomatis.
+
+HOW TO RUN:
+1. Install Python.
+2. Open project folder in VS Code.
+3. If needed: python -m pip install -r requirements.txt
+4. Run: python main.py
+
+MAIN FEATURES:
+1. Memilih jenis hasil panen (OptionMenu).
+2. Memasukkan berat yang dijual dan harga jual per kilogram.
+3. Menghitung total pendapatan otomatis dari beberapa jenis panen.
+4. Menampilkan ringkasan hasil penjualan dan tombol Reset.
+
+INPUT -> PROCESS -> OUTPUT:
+Input: Jenis hasil panen, berat yang dijual (kg), dan harga jual per kg.
+Process: Mengalikan berat dengan harga per kg untuk tiap penjualan, lalu menjumlahkan seluruh pendapatan.
+Output: Ringkasan penjualan per jenis panen dan total pendapatan.
+
+NOTES: Contoh: Jagung 50 kg x Rp5.000 = Rp250.000; Padi 100 kg x Rp7.000 = Rp700.000; Total pendapatan Rp950.000. Dibuat dengan Tkinter (OptionMenu, Entry, Listbox).

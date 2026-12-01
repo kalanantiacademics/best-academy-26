@@ -1,0 +1,25 @@
+PROJECT: GROWSTOCK - DIGITAL GARDENING INVENTORY
+STUDENT: Galang Sulton Al Adhim
+THEME: Agriculture
+PROBLEM: Petani atau pecinta tanaman sering lupa mencatat stok pupuk, bibit, alat, dan vitamin, sehingga kehabisan barang saat dibutuhkan.
+GOAL: Membantu pengguna mencatat dan memantau stok perlengkapan berkebun, serta mengetahui barang yang hampir habis.
+
+HOW TO RUN:
+1. Install Python.
+2. Open project folder in VS Code.
+3. If needed: python -m pip install -r requirements.txt
+4. Run: python main.py
+
+MAIN FEATURES:
+1. Menambah barang dengan nama, kategori (Fertilizer, Seeds, Tools, Vitamin), jumlah stok, dan stok minimum.
+2. Tabel inventaris (Treeview) yang menampilkan nama, kategori, stok, dan status barang.
+3. Status otomatis: "Low Stock" jika stok kurang dari atau sama dengan stok minimum, "Available" jika masih aman.
+4. Tombol Stock In (+1) dan Stock Out (-1) untuk mengubah stok barang yang dipilih.
+5. Tombol Delete untuk menghapus barang, serta pesan peringatan jika data tidak valid atau barang belum dipilih.
+
+INPUT -> PROCESS -> OUTPUT:
+Input: Nama barang, kategori, stok, stok minimum, dan barang yang dipilih di tabel.
+Process: Memeriksa input, menyimpan barang ke daftar inventaris, mengubah stok (+1 / -1), lalu membandingkan stok dengan stok minimum.
+Output: Tabel inventaris beserta status stok (Low Stock / Available) dan pesan peringatan.
+
+NOTES: Dibuat dengan Tkinter (Entry, Combobox, Treeview, Button) dan messagebox untuk peringatan. Tombol Stock Out tidak bisa membuat stok menjadi kurang dari 0.

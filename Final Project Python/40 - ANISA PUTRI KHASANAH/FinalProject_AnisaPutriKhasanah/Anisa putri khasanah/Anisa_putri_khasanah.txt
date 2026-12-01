@@ -1,0 +1,24 @@
+PROJECT: TIMBANG PANEN KILAT (APLIKASI KONVERSI & HITUNG TOTAL HASIL PANEN)
+STUDENT: Anisa Putri Khasanah
+THEME: Agriculture
+PROBLEM: Petani memanen dalam satuan berbeda (karung, keranjang, kilogram) sehingga sulit menghitung total secara manual.
+GOAL: Menghitung total berat hasil panen dari berbagai wadah dan mengonversinya otomatis ke kilogram.
+
+HOW TO RUN:
+1. Install Python.
+2. Open project folder in VS Code.
+3. If needed: python -m pip install -r requirements.txt
+4. Run: python main.py
+
+MAIN FEATURES:
+1. Input nama panen dan jumlah karung atau keranjang.
+2. Pilihan jenis wadah (Radiobutton): karung 50 kg, keranjang 20 kg, atau kilogram langsung.
+3. Tombol Tambah dan Reset.
+4. Menampilkan riwayat input dan total berat dalam kilogram.
+
+INPUT -> PROCESS -> OUTPUT:
+Input: Nama panen, jumlah, dan pilihan jenis wadah.
+Process: Mengalikan jumlah dengan berat per wadah, lalu menambahkannya ke total.
+Output: Riwayat input dan total berat hasil panen (kg).
+
+NOTES: Contoh: 3 karung padi = 150 kg, ditambah 5 keranjang = 100 kg, total 250 kg. Dibuat dengan Tkinter (Entry, Radiobutton, Listbox).

@@ -1,0 +1,24 @@
+PROJECT: PENGELOMPOKAN KUALITAS HASIL PANEN
+STUDENT: Murdiah Safitri
+THEME: Agriculture
+PROBLEM: Pengguna sulit membedakan hasil panen yang berkualitas bagus, sedang, dan kurang bagus.
+GOAL: Mengelompokkan hasil panen berdasarkan grade, lalu menampilkan persentase dan kesimpulan kualitas panen.
+
+HOW TO RUN:
+1. Install Python.
+2. Open project folder in VS Code.
+3. If needed: python -m pip install -r requirements.txt
+4. Run: python main.py
+
+MAIN FEATURES:
+1. Input nama dan jumlah hasil panen.
+2. Memilih kualitas: Grade A (bagus), Grade B (sedang), Grade C (kurang bagus) lewat OptionMenu.
+3. Menghitung jumlah tiap grade dan persentasenya.
+4. Menampilkan kesimpulan kualitas panen dan tombol Reset.
+
+INPUT -> PROCESS -> OUTPUT:
+Input: Nama hasil panen, jumlah (kg), dan grade kualitas.
+Process: Menjumlahkan hasil panen tiap grade, menghitung persentase, lalu menentukan kesimpulan dengan if-elif-else.
+Output: Jumlah dan persentase tiap grade serta kesimpulan kualitas panen (bagus/sedang/kurang bagus).
+
+NOTES: Contoh: dari 100 kg tomat -> Grade A 50 kg, B 30 kg, C 20 kg. Dibuat dengan Tkinter (Entry, OptionMenu, Button).

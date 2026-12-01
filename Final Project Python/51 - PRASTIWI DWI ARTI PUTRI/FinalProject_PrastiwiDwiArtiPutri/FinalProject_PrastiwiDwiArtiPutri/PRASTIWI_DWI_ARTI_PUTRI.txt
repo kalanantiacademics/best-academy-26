@@ -1,0 +1,23 @@
+PROJECT: GREENCHECK
+STUDENT: Prastiwi Dwi Arti Putri
+THEME: Agriculture
+PROBLEM: Pemula tidak tahu perawatan apa yang dibutuhkan tanaman ketika kondisinya tampak bermasalah.
+GOAL: Mengecek kondisi tanaman lewat pertanyaan sederhana (Ya/Tidak), lalu memberi saran perawatan.
+
+HOW TO RUN:
+1. Install Python.
+2. Open project folder in VS Code.
+3. If needed: python -m pip install -r requirements.txt
+4. Run: python main.py
+
+MAIN FEATURES:
+1. Pertanyaan Ya/Tidak: daun menguning, tanah kering, daun layu, dan tanaman kurang cahaya (Radiobutton).
+2. Tombol Periksa untuk menganalisis jawaban.
+3. Menampilkan hasil pemeriksaan dan saran perawatan.
+
+INPUT -> PROCESS -> OUTPUT:
+Input: Jawaban Ya/Tidak untuk kondisi daun, tanah, dan cahaya tanaman.
+Process: Memeriksa kombinasi jawaban dengan logika percabangan if-elif-else.
+Output: Hasil pemeriksaan (kemungkinan masalah) dan saran perawatan.
+
+NOTES: Contoh: daun menguning = Ya, tanah kering = Ya -> tanaman kemungkinan kekurangan air; saran: periksa kelembapan tanah dan siram secukupnya. Dibuat dengan Tkinter (Radiobutton, Button, Label).

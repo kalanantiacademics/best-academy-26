@@ -1,0 +1,24 @@
+PROJECT: PLANTCARE
+STUDENT: Arjuna Hidayah Pamungkas
+THEME: Agriculture
+PROBLEM: Pengguna sering lupa merawat tanaman sehingga tanaman layu.
+GOAL: Membantu pengguna merawat tanaman secara teratur dan membiasakan membuat jadwal perawatan.
+
+HOW TO RUN:
+1. Install Python.
+2. Open project folder in VS Code.
+3. If needed: python -m pip install -r requirements.txt
+4. Run: python main.py
+
+MAIN FEATURES:
+1. Input nama tanaman dan pilihan jenis tanaman (OptionMenu).
+2. Menampilkan jadwal penyiraman dan jadwal pemberian pupuk sesuai jenis tanaman.
+3. Pengingat sederhana berdasarkan berapa hari yang lalu tanaman terakhir disiram.
+4. Checklist aktivitas perawatan: menyiram, memberi pupuk, membersihkan daun.
+
+INPUT -> PROCESS -> OUTPUT:
+Input: Nama tanaman, jenis tanaman, berapa hari sejak terakhir disiram, dan checklist kegiatan.
+Process: Mengambil jadwal sesuai jenis tanaman, membandingkannya dengan hari sejak terakhir disiram, lalu menghitung kegiatan yang sudah selesai.
+Output: Jadwal perawatan, pengingat penyiraman, dan jumlah kegiatan yang selesai.
+
+NOTES: Contoh: tanaman "Lidah Mertua" jenis Sukulen -> siram setiap 10 hari, pupuk setiap 30 hari. Dibuat dengan Tkinter (Entry, OptionMenu, Checkbutton).

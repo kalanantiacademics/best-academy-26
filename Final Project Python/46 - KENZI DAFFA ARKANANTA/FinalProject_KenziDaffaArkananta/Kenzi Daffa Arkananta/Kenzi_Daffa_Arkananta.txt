@@ -1,0 +1,25 @@
+PROJECT: FLORACARE
+STUDENT: Kenzi Daffa Arkananta
+THEME: Agriculture
+PROBLEM: Tanaman bisa kekurangan air dan nutrisi karena pengguna tidak teratur merawatnya.
+GOAL: Membantu pengguna merawat tanaman secara teratur lewat jadwal menyiram dan memupuk.
+
+HOW TO RUN:
+1. Install Python.
+2. Open project folder in VS Code.
+3. If needed: python -m pip install -r requirements.txt
+4. Run: python main.py
+
+MAIN FEATURES:
+1. Menambahkan nama tanaman dan memilih jenis tanaman.
+2. Menentukan jadwal penyiraman dan jadwal pemberian pupuk (setiap berapa hari).
+3. Menampilkan daftar tanaman beserta status perawatannya.
+4. Tombol Sudah Disiram, Sudah Dipupuk, dan Hari Berikutnya.
+5. Pesan pengingat untuk tanaman yang perlu dirawat hari ini.
+
+INPUT -> PROCESS -> OUTPUT:
+Input: Nama tanaman, jenis tanaman, jadwal siram (hari), jadwal pupuk (hari), dan tanaman yang dipilih di daftar.
+Process: Mengurangi sisa hari tiap pergantian hari, lalu memeriksa tanaman yang sisa harinya sudah habis.
+Output: Daftar tanaman dengan status siram dan pupuk, serta pesan pengingat perawatan.
+
+NOTES: Tombol Hari Berikutnya dipakai untuk mensimulasikan pergantian hari. Dibuat dengan Tkinter (Entry, OptionMenu, Listbox, Button).

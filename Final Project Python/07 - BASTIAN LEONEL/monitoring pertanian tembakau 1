@@ -1,0 +1,74 @@
+import customtkinter as ctk
+
+def cek_kondisi():
+    # Ambil data dari input
+    suhu = float(input_suhu.get())
+    lembap = float(input_lembap.get())
+    ph = float(input_ph.get())
+
+    # Cek Suhu
+    if suhu >= 20 and suhu <= 30:
+        s_suhu = "Optimal"
+    elif suhu >= 15 and suhu < 20:
+        s_suhu = "Agak Rendah"
+    elif suhu > 30 and suhu <= 35:
+        s_suhu = "Agak Tinggi"
+    else:
+        s_suhu = "Tidak Ideal"
+
+    # Cek Kelembapan
+    if lembap >= 60 and lembap <= 80:
+        s_lembap = "Optimal"
+    else:
+        s_lembap = "Perlu Dijaga"
+
+    # Cek pH
+    if ph >= 5.5 and ph <= 6.5:
+        s_ph = "Optimal"
+    else:
+        s_ph = "Perlu Dijaga"
+
+    # Kesimpulan
+    if s_suhu == "Optimal" and s_lembap == "Optimal" and s_ph == "Optimal":
+        hasil = "Kondisi Sangat Baik!"
+    else:
+        hasil = "Perlu Perhatian"
+
+    # Tampilkan di konsol
+    print("=== HASIL MONITORING ===")
+    print("Suhu      :", suhu, "->", s_suhu)
+    print("Kelembapan:", lembap, "% ->", s_lembap)
+    print("pH Tanah  :", ph, "->", s_ph)
+    print("Kesimpulan:", hasil)
+    print("-------------------------")
+
+# ==== Buat Jendela Aplikasi ====
+ctk.set_appearance_mode("light")
+app = ctk.CTk()
+app.title("Monitoring Tembakau")
+app.geometry("320x380")
+
+# Judul
+ctk.CTkLabel(app, text="🌱 MONITORING TEMBAKAU", font=("Arial", 13, "bold")).pack(pady=15)
+
+# Kolom Input
+ctk.CTkLabel(app, text="Suhu Udara (°C):").pack()
+input_suhu = ctk.CTkEntry(app)
+input_suhu.pack(pady=3)
+
+ctk.CTkLabel(app, text="Kelembapan (%):").pack()
+input_lembap = ctk.CTkEntry(app)
+input_lembap.pack(pady=3)
+
+ctk.CTkLabel(app, text="pH Tanah:").pack()
+input_ph = ctk.CTkEntry(app)
+input_ph.pack(pady=3)
+
+# Tombol
+ctk.CTkButton(app, text="CEK", command=cek_kondisi).pack(pady=15)
+
+# Hasil
+label_hasil = ctk.CTkLabel(app, text="Masukkan data lalu klik CEK")
+label_hasil.pack(pady=10)
+
+app.mainloop()

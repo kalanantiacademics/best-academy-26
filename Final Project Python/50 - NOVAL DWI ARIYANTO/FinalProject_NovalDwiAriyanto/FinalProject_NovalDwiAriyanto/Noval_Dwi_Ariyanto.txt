@@ -1,0 +1,25 @@
+PROJECT: PLANTIVA - SMART PLANT CARE SYSTEM
+STUDENT: Noval Dwi Ariyanto
+THEME: Agriculture
+PROBLEM: Pengguna sering lupa kapan harus menyiram tanaman dan tidak mencatat kondisi tanamannya, sehingga tanaman mudah layu atau sakit.
+GOAL: Membantu pengguna mencatat data tanaman, jadwal penyiraman, dan kondisinya, serta mengingatkan tanaman yang perlu disiram.
+
+HOW TO RUN:
+1. Install Python.
+2. Open project folder in VS Code.
+3. If needed: python -m pip install -r requirements.txt
+4. Run: python main.py
+
+MAIN FEATURES:
+1. Menambah tanaman dengan nama, jenis (Flower, Vegetable, Fruit), tanggal penyiraman, dan kondisi (Healthy, Wilting, Sick).
+2. Tabel daftar tanaman (Treeview) yang menampilkan semua data tanaman.
+3. Validasi input: semua kolom wajib diisi dan tanggal harus berformat YYYY-MM-DD.
+4. Tombol Delete Plant untuk menghapus tanaman yang dipilih.
+5. Tombol Care Reminder untuk menampilkan tanaman yang sudah waktunya disiram.
+
+INPUT -> PROCESS -> OUTPUT:
+Input: Nama tanaman, jenis tanaman, tanggal penyiraman (YYYY-MM-DD), kondisi tanaman, dan tanaman yang dipilih di tabel.
+Process: Memeriksa kelengkapan dan format tanggal, menyimpan data ke daftar tanaman, lalu membandingkan tanggal penyiraman dengan tanggal hari ini.
+Output: Tabel daftar tanaman, pesan peringatan jika input salah, dan pengingat tanaman yang perlu disiram.
+
+NOTES: Dibuat dengan Tkinter (Entry, Combobox, Treeview, Button), messagebox untuk pesan, dan modul datetime untuk membaca tanggal. Contoh format tanggal: 2026-11-25.

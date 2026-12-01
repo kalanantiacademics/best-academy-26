@@ -1,0 +1,25 @@
+print("🌾 SIMULASI PERTUMBUHAN TANAMAN PADI 🌾")
+print("=" * 45)
+
+tahapan = [
+    ("Benih Padi", "Benih mulai ditanam di tanah 🌱"),
+    ("Perkecambahan", "Akar dan tunas mulai tumbuh 🌱"),
+    ("Bibit Padi", "Daun muda mulai muncul 🌿"),
+    ("Anakan Padi", "Batang dan daun semakin banyak 🌾"),
+    ("Bunting", "Malai mulai terbentuk 🌾"),
+    ("Berbunga", "Bunga padi mulai keluar 🌼"),
+    ("Pengisian Bulir", "Bulir padi mulai berisi 🌾"),
+    ("Siap Panen", "Padi menguning dan siap dipanen 🌾")
+]
+
+for hari, (tahap, keterangan) in enumerate(tahapan):
+    print(f"\nTahap {hari + 1}: {tahap}")
+    print(f"Keterangan: {keterangan}")
+
+    persentase = int((hari + 1) / len(tahapan) * 100)
+    print(f"Pertumbuhan: {persentase}%")
+
+    print("[" + "█" * (hari + 1) +
+          "-" * (len(tahapan) - hari - 1) + "]")
+
+print("/n🎉 SELAMAT TANAMAN PADI SIAP DIPANEN!🌾 ")

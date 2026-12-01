@@ -1,0 +1,23 @@
+PROJECT: PLANT DOCTOR
+STUDENT: Hanifa Wilda Cah yani
+THEME: Agriculture
+PROBLEM: Siswa belum mengetahui masalah umum pada tanaman dan cara mengatasinya.
+GOAL: Membuat aplikasi dokter tanaman sederhana yang memberi kemungkinan masalah dan solusi perawatan berdasarkan gejala.
+
+HOW TO RUN:
+1. Install Python.
+2. Open project folder in VS Code.
+3. If needed: python -m pip install -r requirements.txt
+4. Run: python main.py
+
+MAIN FEATURES:
+1. Pilihan gejala (Checkbutton): daun menguning, daun layu, daun berbercak, pertumbuhan lambat, tanah terlalu kering, tanaman kurang cahaya.
+2. Tombol Periksa dan tombol Reset.
+3. Memberi kemungkinan masalah dan solusi sesuai gejala.
+
+INPUT -> PROCESS -> OUTPUT:
+Input: Gejala yang dicentang pengguna (satu atau lebih).
+Process: Memeriksa kombinasi gejala dengan logika percabangan if-elif-else.
+Output: Kemungkinan masalah dan saran perawatan.
+
+NOTES: Contoh: daun layu + tanah kering -> periksa kelembapan tanah dan siram tanaman secukupnya. Dibuat dengan Tkinter (Checkbutton, Button, Label).

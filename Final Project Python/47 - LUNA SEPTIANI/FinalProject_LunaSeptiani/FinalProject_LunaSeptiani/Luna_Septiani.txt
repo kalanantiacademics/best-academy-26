@@ -1,0 +1,24 @@
+PROJECT: PANENPEDIA: ENSIKLOPEDI MINI & KALKULATOR TEBAK BERAT
+STUDENT: Luna Septiani
+THEME: Agriculture
+PROBLEM: Anak-anak dan pemula belum mengenal berbagai hasil panen serta belum terbiasa memperkirakan berat hasil panen.
+GOAL: Mengenalkan hasil panen lewat ensiklopedi sederhana yang dilengkapi mini-game tebak berat untuk belajar literasi pertanian sejak dini.
+
+HOW TO RUN:
+1. Install Python.
+2. Open project folder in VS Code.
+3. If needed: python -m pip install -r requirements.txt
+4. Run: python main.py
+
+MAIN FEATURES:
+1. Daftar hasil panen (Padi, Jagung, Cabai, Tomat) menggunakan Listbox.
+2. Detail informasi: deskripsi singkat, waktu panen ideal, dan tips merawat tanaman.
+3. Mini-game tebak berat: jumlah keranjang diacak, pengguna menebak total berat.
+4. Menampilkan berat asli dan selisih tebakan.
+
+INPUT -> PROCESS -> OUTPUT:
+Input: Tanaman yang dipilih dari Listbox dan angka tebakan berat (kg).
+Process: Mengambil data tanaman, mengacak jumlah keranjang, lalu menghitung selisih antara tebakan dan berat asli.
+Output: Informasi tanaman, soal tebak berat, berat asli, selisih tebakan, dan pesan penilaian.
+
+NOTES: Data tanaman disimpan di dictionary. Dibuat dengan Tkinter (Listbox, Entry, Button) dan modul random.
