@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fredoka:wght@500;600&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Nunito:wght@800&display=swap"
         rel="stylesheet">
     <style>
         :root {
@@ -20,7 +20,7 @@
             --orange: #ff8a34;
             --yellow: #ffd53d;
             --line: #dce8f0;
-            font-family: Inter, Arial, sans-serif;
+            font-family: Arial, sans-serif;
             color: var(--ink);
             background: #effaff;
             color-scheme: light
@@ -82,7 +82,9 @@
         }
 
         .head {
-            padding: 32px 32px 29px;
+            display: grid;
+            grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+            align-items: center;
             background: linear-gradient(115deg, #f4fbff, #eefcf8 52%, #fff8df);
             border-bottom: 1px solid var(--line);
             position: relative
@@ -94,22 +96,40 @@
             top: 0;
             left: 0;
             right: 0;
+            z-index: 1;
             height: 5px;
             background: linear-gradient(90deg, #2f80ed, #16bde8, #28b875, #ffd53d, #ff8a34)
         }
 
         h1 {
-            font-family: Fredoka, Inter, sans-serif;
+            font-family: Nunito, "Arial Rounded MT Bold", Arial, sans-serif;
             font-size: clamp(30px, 4vw, 49px);
             line-height: 1.08;
-            font-weight: 600;
+            font-weight: 800;
             letter-spacing: -.02em;
-            margin: 0
+            margin: 0;
+            padding: 28px 0 28px 32px;
         }
 
         h1 span {
             color: #0284c7;
             display: block
+        }
+
+        .header-art {
+            display: block;
+            width: 100%;
+            height: clamp(160px, 21vw, 280px);
+            object-fit: cover;
+            object-position: center 15%;
+            align-self: stretch;
+        }
+
+        h2,
+        h3,
+        strong,
+        b {
+            font-weight: 700;
         }
 
         .layout {
@@ -151,7 +171,7 @@
             background: transparent;
             border-radius: 7px;
             text-align: left;
-            font-weight: 500;
+            font-weight: 400;
             font-size: 14px
         }
 
@@ -162,7 +182,7 @@
         .filter[aria-pressed=true] {
             background: #2f80ed;
             color: #fff;
-            font-weight: 600
+            font-weight: 700
         }
 
 
@@ -275,13 +295,12 @@
             display: flex;
             flex-direction: column;
             flex: 1;
-            gap: 8px
+            gap: 3px
         }
 
         .project h3 {
             font-size: 16px;
             line-height: 1.35;
-            block-size: 2.7em;
             display: -webkit-box;
             -webkit-box-orient: vertical;
             -webkit-line-clamp: 2;
@@ -291,71 +310,39 @@
             font-weight: 700
         }
 
-        .author {
+        .school {
             font-size: 13px;
             line-height: 1.35;
             color: #66788d;
-            margin: 0 0 5px;
-            overflow-wrap: anywhere
-        }
-
-        .school {
-            margin: -8px 0 5px;
-            font-size: 12px;
-            color: #66788d;
+            margin: 0;
             overflow-wrap: anywhere
         }
 
         .description {
+            block-size: 7rem;
             margin: 0 0 5px;
+            padding: 10px 12px;
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            background: #f4faff;
             color: #42566a;
             font-size: 13px;
-            line-height: 1.5;
+            line-height: 1.55;
             white-space: pre-line;
-            overflow-wrap: anywhere
+            overflow-wrap: anywhere;
+            overflow-y: auto;
+            scrollbar-gutter: stable;
+            scrollbar-width: thin;
+            scrollbar-color: #6388b0 #e6f1fa;
         }
 
-        .project-byline {
-            min-block-size: 52px;
-        }
-
-        .project-byline .school {
-            margin: 3px 0 0;
-        }
-
-        .description-preview {
-            display: -webkit-box;
-            -webkit-box-orient: vertical;
-            -webkit-line-clamp: 3;
-            block-size: 4.5em;
-            overflow: hidden;
-        }
-
-        .read-more {
-            align-self: flex-start;
-            padding: 2px 0;
-            border: 0;
-            background: transparent;
-            color: #25547d;
-            font-size: 13px;
-            font-weight: 700;
-            text-decoration: underline;
-        }
-
-        #description-dialog {
-            width: min(540px, calc(100% - 24px));
-        }
-
-        .description-content {
-            padding: 20px;
-        }
-
-        .description-content h2 {
-            margin: 0 0 12px;
-            font-size: 19px;
+        .description:focus-visible {
+            outline: 2px solid var(--blue);
+            outline-offset: 2px;
         }
 
         .kind {
+            margin-bottom: 5px;
             font-size: 11px;
             color: #52677c;
             letter-spacing: .035em;
@@ -510,8 +497,9 @@
                 border-radius: 13px
             }
 
-            .head {
-                padding: 23px 17px
+            .head h1 {
+                font-size: clamp(23px, 5vw, 34px);
+                padding: 20px 0 20px 17px;
             }
 
             .layout {
@@ -596,6 +584,9 @@
         <div class="shell">
             <header class="head">
                 <h1>BEST Academy <span>2026</span></h1>
+                <img class="header-art"
+                    src="https://uob-1328237036.cos.ap-singapore.myqcloud.com//file-uploader/images/09ddc975-fa14-480a-aaeb-4b48a326d390.png"
+                    alt="Tim siswa bekerja sama">
             </header>
             <main class="layout">
                 <aside class="side">
@@ -617,15 +608,6 @@
     <dialog id="player" aria-label="Python project player">
         <div class="player-head"><button class="close" id="close" type="button" aria-label="Tutup">×</button></div>
         <div class="frame" id="frame"></div>
-    </dialog>
-    <dialog id="description-dialog" aria-labelledby="description-title">
-        <form method="dialog" class="player-head">
-            <button class="close" type="submit" aria-label="Tutup">×</button>
-        </form>
-        <div class="description-content">
-            <h2 id="description-title"></h2>
-            <p class="description" id="description-text"></p>
-        </div>
     </dialog>
     <script id="project-data" type="application/json">
 [
@@ -1096,7 +1078,7 @@
         "author": "MUHAMMAD ASRAF ZAHIRUL ADRIAN",
         "school": "SDN GAYAM 1",
         "level": "SD",
-        "scratchUrl": "https://scratch.mit.edu/projects/1437785140/",
+        "scratchUrl": "https://scratch.mit.edu/projects/1437785140",
         "thumbnail": "https://uob-1328237036.cos.ap-singapore.myqcloud.com//file-uploader/images/0ec18de3-47bf-4e2b-8a20-4a1a8ed2271a.png",
         "description": "Ini adalah game sederhana \"Tangkap Apel\" yang dibuat di Scratch 3.0. Pemain menggerakkan karakter kucing ke kiri dan kanan di dasar layar untuk menangkap apel. Setiap apel yang tertangkap menambah skor."
     },
@@ -1105,7 +1087,7 @@
         "author": "Aditya Putra Nugraha",
         "school": "SDN KALITIDU 1",
         "level": "SD",
-        "scratchUrl": "https://scratch.mit.edu/projects/1438286370/",
+        "scratchUrl": "https://scratch.mit.edu/projects/1438286370",
         "thumbnail": "https://uob-1328237036.cos.ap-singapore.myqcloud.com//file-uploader/images/4fc1b0b5-3374-4e7b-bd0c-54eb8ed2547d.png",
         "description": "Proyek Scratch ini merupakan permainan interaktif bertema mengusir hama, di mana pemain harus memukul tikus menggunakan palu dengan menekan tombol spasi untuk memperoleh poin. Permainan dilengkapi dengan sistem skor dan batas waktu, sehingga pemain ditantang untuk mendapatkan skor sebanyak mungkin sebelum waktu permainan berakhir."
     },
@@ -1114,7 +1096,7 @@
         "author": "MOHAMMAD BINTANG SYAPUTRA",
         "school": "SDN PADANGAN 1",
         "level": "SD",
-        "scratchUrl": "https://scratch.mit.edu/projects/1398137188/",
+        "scratchUrl": "https://scratch.mit.edu/projects/1398137188",
         "thumbnail": "https://uob-1328237036.cos.ap-singapore.myqcloud.com//file-uploader/images/39f3054b-461d-4340-837a-935f20499619.png",
         "description": "Simulasi Menanam dan Merawat Padi merupakan proyek berbasis Scratch yang mengangkat tema pertanian, khususnya proses penanaman dan perawatan tanaman padi hingga masa panen. Dalam proyek ini, pemain diajak membantu seorang petani bernama Tania untuk menanam bibit padi, memberikan pupuk, menyiram tanaman, serta menggunakan pestisida dalam proses perawatannya."
     },
@@ -1123,18 +1105,423 @@
         "author": "DAFFA HAFISH ARGANI",
         "school": "SDN PURWOSARI 1",
         "level": "SD",
-        "scratchUrl": "https://scratch.mit.edu/projects/1439244752/",
+        "scratchUrl": "https://scratch.mit.edu/projects/1439244752",
         "thumbnail": "https://uob-1328237036.cos.ap-singapore.myqcloud.com//file-uploader/images/affb30f3-abf8-4911-8b43-cc498aa235cf.png",
-        "description": "Ini game tangkap buah di Scratch: pemain menggerakkan mangkuk (Bowl) ke kiri dan kanan dengan tombol panah untuk menangkap pisang dan mangga yang jatuh dari atas di latar lahan pertanian. Setiap buah yang masuk ke mangkuk menambah skor 1, dan pemain menang dengan tampilan pesan \"KAMU MENANG\" saat skor mencapai 20."
+        "description": "Pemain mengendalikan sebuah mangkuk dengan tombol panah kiri dan kanan untuk menangkap pisang dan mangga yang berjatuhan di latar lahan pertanian. Tiap buah yang tertangkap menambah skor 1, dan begitu skor mencapai 20 muncul pesan “KAMU MENANG” lalu permainan berhenti."
     },
     {
         "title": "NADHIF LAILYA NABIL",
         "author": "NADHIF LAILYA NABIL",
         "school": "SDN PURWOSARI 1",
         "level": "SD",
-        "scratchUrl": "https://scratch.mit.edu/projects/1441293994/",
+        "scratchUrl": "https://scratch.mit.edu/projects/1441293994",
         "thumbnail": "https://uob-1328237036.cos.ap-singapore.myqcloud.com//file-uploader/images/82f743f7-78a5-4037-8c92-0f9e35884fd9.png",
         "description": "Ini game simulasi berkebun bertema Harvest Moon di Scratch: karakter Wanda digerakkan dengan tombol panah untuk memanen empat semangka yang tumbuh dan matang secara bergantian. Semangka yang sudah matang bisa dipanen dengan menekan spasi saat Wanda menyentuhnya (skor bertambah 1), tetapi jika dibiarkan terlalu lama akan berubah warna dan menjadi busuk."
+    },
+    {
+        "title": "VANITA SHAZIA SATYAWADA SAMAHITA",
+        "author": "VANITA SHAZIA SATYAWADA SAMAHITA",
+        "school": "SDN KALITIDU 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1384055340",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/2df11c2c-f690-44eb-8211-85b544b5e93f.png",
+        "description": "Ini game simulasi menanam pohon di Scratch: karakter Tera menyapa dan mengajak menanam pohon, lalu pemain menekan 1 untuk menanam bibit dan 2 untuk menyiramnya. Pohon membesar saat disiram dan setelah cukup besar menghasilkan oksigen yang dihitung dalam variabel, dengan awan sebagai hiasan."
+    },
+    {
+        "title": "MOHAMMAD ABDULLAH ALAMIN",
+        "author": "MOHAMMAD ABDULLAH ALAMIN",
+        "school": "SDN 1 PADANGAN",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1408555903",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/b1525c34-7054-4279-80f3-f7fb6cda287b.png",
+        "description": "Pico, karakter dalam animasi cerita panen ini, tampil di kebun pohon apel dan mengatakan dirinya bahagia karena hari ini akan memanen. Ia terus bergerak mendekati pohon sambil mengeluh buahnya sulit diambil; tidak ada kontrol pemain maupun skor."
+    },
+    {
+        "title": "ALMEERA",
+        "author": "ALMEERA",
+        "school": "SDN 1 PADANGAN",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1408325723",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/f6956421-03d4-4652-9d66-1295d87de8f5.png",
+        "description": "Animasi belajar berhitung di kebun apel: Ruby berjalan dari pohon pertama (dua apel) ke pohon kedua (tiga apel) sambil berbicara, lalu mengajak penonton menjumlahkan 2 + 3 dengan jawaban lima. Kupu-kupu terbang di latar langit biru sebagai pelengkap suasana."
+    },
+    {
+        "title": "MUHAMMAD FAIRUZ ALWA NUHA",
+        "author": "MUHAMMAD FAIRUZ ALWA NUHA",
+        "school": "SDN KALITIDU 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1440191778",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/af8a1e1f-92f5-498e-9d41-02e66adec1ad.png",
+        "description": "Simulasi bertani wortel bergaya piksel bertajuk “dari kebun ke pasar”: pemain berjalan dengan tombol panah di area kebun dan pasar, memilih alat lewat tombol 1–4, menyiram tanaman melewati beberapa fase tumbuh, lalu memanen wortel. Wortel dijual di toko dengan klik (tiap wortel menambah 2 koin) dan koinnya dipakai berbelanja, dilengkapi inventory, tutorial, dan tombol pause."
+    },
+    {
+        "title": "MEI REFALINTIA PUTRI AZHRA",
+        "author": "MEI REFALINTIA PUTRI AZHRA",
+        "school": "SDN KALITIDU 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1379719108",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/81f83a2e-2fb8-4bbb-8fa6-38e605fd808f.png",
+        "description": "Karakter Tera digerakkan dengan tombol panah; tombol 1 menanam pohon dan tombol 2 menyiramnya. Pohon yang disiram membesar, dan pohon yang sudah besar menambah variabel oksigen, dengan musik latar dan awan sebagai pelengkap."
+    },
+    {
+        "title": "AISYAH HASNA NAZAFARIN",
+        "author": "AISYAH HASNA NAZAFARIN",
+        "school": "SDN KALITIDU 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1439214906",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/2bf7c5ef-23f5-4e52-b223-27d3631e1159.png",
+        "description": "Cerita animasi perjalanan ke sekolah: bus kota datang, berhenti, lalu pergi, dan latar berubah menjadi sekolah. Pico turun dari bus dan berjalan menuju sekolah sambil berkata “akhirnya sampai juga”."
+    },
+    {
+        "title": "DAIVA AFIFAH IZZAYANI",
+        "author": "DAIVA AFIFAH IZZAYANI",
+        "school": "SDN PURWOSARI 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1439236762",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/c6abcd21-d0b4-4e83-9436-bae6afbb5214.png",
+        "description": "Dalam waktu 10 detik, pemain menggerakkan mangkuk dengan panah kiri/kanan untuk menangkap benda yang jatuh acak dari atas di kebun. Apel bernilai 2, pisang 5, semangka 10, sedangkan bola basket mengurangi 5 poin; saat waktu habis muncul pesan “waktu habis!!."
+    },
+    {
+        "title": "JENIFER BERLIANI SHOLIKHAH",
+        "author": "JENIFER BERLIANI SHOLIKHAH",
+        "school": "SDN PUROSARI 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1439236762",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/c6abcd21-d0b4-4e83-9436-bae6afbb5214.png",
+        "description": "Dalam waktu 10 detik, pemain menggerakkan mangkuk dengan panah kiri/kanan untuk menangkap benda yang jatuh acak dari atas di kebun. Apel bernilai 2, pisang 5, semangka 10, sedangkan bola basket mengurangi 5 poin; saat waktu habis muncul pesan “waktu habis!! game”"
+    },
+    {
+        "title": "MIKHAYLA NAJWA SALSABILA PUTRI",
+        "author": "MIKHAYLA NAJWA SALSABILA PUTRI",
+        "school": "SDN PURWOSARI 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1439241048",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/c6ba40ec-8ea7-461d-a336-b92ab002863e.png",
+        "description": "Game dengan batas waktu 10 detik ini menjatuhkan apel terus-menerus dari posisi acak, dan pemain menangkapnya memakai mangkuk yang digerakkan panah kiri/kanan. Skor bertambah 2 untuk setiap apel yang tertangkap, lalu tulisan “game over” muncul saat waktu habis."
+    },
+    {
+        "title": "KAYLA TRISTY MEIDHI",
+        "author": "KAYLA TRISTY MEIDHI",
+        "school": "SDN PURWOSARI 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1439240950",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/50d722eb-f1f7-42a4-9b7f-23b086a3725c.png",
+        "description": "Ini game tangkap apel di Scratch dengan waktu 10 detik: apel terus muncul dari atas pada posisi acak dan pemain menangkapnya dengan mangkuk yang digerakkan panah kiri/kanan. Setiap apel yang tertangkap menambah skor 2, lalu saat waktu habis muncul tulisan “game over”."
+    },
+    {
+        "title": "MIKAYLA RIZKY SEPTIA",
+        "author": "MIKAYLA RIZKY SEPTIA",
+        "school": "SDN PURWOSARI 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1439240826",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/0d676f32-c4e7-44be-9d96-041a68e66b6c.png",
+        "description": "Berlatar kastil dan langit, dengan pohon dan kupu-kupu sebagai hiasan, pemain menangkap apel yang jatuh acak memakai mangkuk (panah kiri/kanan) selama 10 detik. Setiap apel menambah skor 2, dan saat waktu habis muncul pesan “waktu habis game over”."
+    },
+    {
+        "title": "NADHIFA DWI AYU QANITA",
+        "author": "NADHIFA DWI AYU QANITA",
+        "school": "SDN PURWOSARI 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1439244882",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/f02c790c-7e29-4c5f-936d-47ca2b40a067.png",
+        "description": "Stroberi dan pisang jatuh acak dari atas selama 10 detik, dan pemain menangkapnya dengan mangkuk yang digerakkan panah kiri/kanan. Stroberi bernilai 5 poin dan pisang 10 poin, dan pesan “waktu habis game over” muncul ketika waktu habis."
+    },
+    {
+        "title": "ALESHA PUTRI OKTAVIANI",
+        "author": "ALESHA PUTRI OKTAVIANI",
+        "school": "SDN PURWOSARI 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1439241010",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/9187f06a-6f4b-4fc2-9292-d67b0af37e9b.png",
+        "description": "Ini game tangkap pisang di Scratch dengan waktu 10 detik: pisang jatuh dari posisi acak dan pemain menggerakkan mangkuk dengan panah kiri/kanan untuk menangkapnya. Setiap pisang yang tertangkap menambah skor 2, dan saat waktu habis muncul pesan “waktu habis! game over”."
+    },
+    {
+        "title": "MUHAMADRASYAPUTRAARISTA",
+        "author": "MUHAMADRASYAPUTRAARISTA",
+        "school": "SDNGAYAM1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1437780776",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/43e1a785-45f9-4d0a-9154-2b553964c202.png",
+        "description": "Kucing bergerak di dasar layar dengan panah kiri/kanan (tombol kanan membuatnya mundur dan tombol kiri maju) untuk menangkap apel. Setiap apel yang menyentuh kucing menambah skor 1 lalu berpindah ke posisi acak, tanpa batas waktu."
+    },
+    {
+        "title": "WAFA RENDRA ZAMANI",
+        "author": "WAFA RENDRA ZAMANI",
+        "school": "SD KALITIDU 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1398436605",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/430f8055-3895-4b4a-9078-e7cf5e97ee14.png",
+        "description": "Simulasi menanam dan menyiram pohon berlatar matahari dan awan: Tera digerakkan dengan panah, spasi menanam bibit, dan tombol M menyiram. Pohon membesar saat disiram dan menambah variabel oksigen setelah cukup besar."
+    },
+    {
+        "title": "RAFAN HAFIIS NUR AULIA",
+        "author": "RAFAN HAFIIS NUR AULIA",
+        "school": "SDN KALITIDU 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1398732200",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/04d54211-2e54-4ec3-88c9-37fe7ca7b88c.png",
+        "description": "Karakter bernama “jean” menanam bibit dengan spasi dan menyiramnya dengan tombol X di latar matahari dan awan. Pohon membesar saat disiram dan menambah variabel oksigen begitu cukup besar."
+    },
+    {
+        "title": "AISHA AYUDIA ZAHIRA",
+        "author": "AISHA AYUDIA ZAHIRA",
+        "school": "SDN PURWOSARI 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1439236982",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/baf1753c-b71e-4c15-a2ce-4ee2a4159dbf.png",
+        "description": "Dengan latar “my garden” dan waktu 10 detik, semangka, stroberi, dan apel jatuh acak untuk ditangkap memakai mangkuk yang digerakkan panah kiri/kanan. Nilainya berbeda tiap buah (semangka 3, stroberi 5, apel 4), dan pesan “waktu sudah habis game over” muncul saat waktu habis."
+    },
+    {
+        "title": "ADINDA ARSY ATTAHIRA",
+        "author": "ADINDA ARSY ATTAHIRA",
+        "school": "SDN PURWOSARI 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1441103933",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/04aeded1-fe06-48d1-a003-fcc6fe9bf0ef.png",
+        "description": "Semangka, stroberi, dan apel jatuh acak di latar taman, dan pemain menangkapnya dengan mangkuk (panah kiri/kanan) dalam waktu 10 detik. Tiap jenis buah memberi poin berbeda, dan tulisan “game over” tampil saat waktu habis."
+    },
+    {
+        "title": "ARIMBI PRAMUDYA",
+        "author": "ARIMBI PRAMUDYA",
+        "school": "SDN 1 PADANGAN",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1408772374",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/94450efb-503f-41b7-b213-20865ebb3c92.png",
+        "description": "Animasi pendek yang belum selesai: Avery menyapa, mengajak bermain, lalu berkata “Put the trash” sambil berjalan, diikuti kantong makanan (Takeout). Pisang muncul dan menghilang di latar langit biru, tanpa skor atau interaksi pemain."
+    },
+    {
+        "title": "FATIN ALLSSYA",
+        "author": "FATIN ALLSSYA",
+        "school": "SDN 1 PADANGAN",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1398147201",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/32e512e8-3e01-4d79-af6a-d29dbb689da0.png",
+        "description": "Media belajar interaktif tentang cara menanam kubis dengan alur bertahap: petani membuka dengan sambutan di kebun sayur, lalu pemain mengikuti langkah menanam (tanah, benih, pot) sambil memilih jawaban soal lewat klik. Jawaban benar melanjutkan ke tahap berikutnya, jawaban salah memunculkan tanda salah, dan program ditutup dengan “Selamat belajar! Jumpa lagi!” beserta musik latar."
+    },
+    {
+        "title": "AULINA INDAH SABRINA",
+        "author": "AULINA INDAH SABRINA",
+        "school": "SDN 1 PADANGAN",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1399421044",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/3b76449f-c466-4150-b266-2f8af22a3df4.png",
+        "description": "Giga berjalan di kebun dalam animasi pendek bertema panen ini sambil menyebut buah yang ia petik hari ini sangat segar. Ia kemudian berkata akan memanen dan melihat pamannya di kejauhan, dengan tanaman stroberi sebagai hiasan; belum ada interaksi pemain."
+    },
+    {
+        "title": "DIKI APRILYANTO",
+        "author": "DIKI APRILYANTO",
+        "school": "SDN 1 PADANGAN",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1398133684",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/233aee67-11b3-4a19-8caf-fc04aac1abb3.png",
+        "description": "Animasi pendek tentang panen apel: Cassy memperkenalkan diri sebagai “Diki” dan bahagia karena hari ini ia akan memanen apel. Sementara karakter berpindah-pindah tempat, apel di pohon ikut “berbicara” bahwa ia akan dimakan tuannya."
+    },
+    {
+        "title": "M ABIDZAR FARAZ",
+        "author": "M ABIDZAR FARAZ",
+        "school": "SDN 1 PADANGAN",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1398129995",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/b9924e56-710b-4932-863f-3a2b62e16b16.png",
+        "description": "Suasana taman bunga digambarkan lewat seekor kumbang yang menyapa lalu terbang acak dari bunga ke bunga, sementara burung dara berputar-putar di sekitarnya. Proyek ini tidak memiliki skor maupun kontrol pemain."
+    },
+    {
+        "title": "ARYA DEWANGGA",
+        "author": "ARYA DEWANGGA",
+        "school": "SDN KALITIDU 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1441102227",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/47eb886f-dc4f-4d54-929f-d3827f8622e6.png",
+        "description": "Simulasi menanam pohon dengan karakter Tera yang bergerak lewat tombol panah atau A/D; tombol 1 menanam pohon dan tombol 2 menyiramnya. Pohon yang disiram membesar hingga ukuran tertentu, dan pohon yang sudah besar menambah variabel oksigen secara berkala, diiringi musik latar."
+    },
+    {
+        "title": "MOHAMMAD RAFFA AHSANUNNASI",
+        "author": "MOHAMMAD RAFFA AHSANUNNASI",
+        "school": "SDN 1 PADANGAN",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1398130681",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/e6c286d7-ec2a-4fc1-86a5-2340cc08ec58.png",
+        "description": "Permainan membasmi hama di sawah: keong, belalang, burung, dan tikus muncul serta menghilang di posisi acak, dan setiap hama yang diklik menambah skor 5. Pemain menang jika skor melebihi 100 (latar berganti dan muncul “Kamu Menang”), tetapi mengeklik bom langsung membuatnya kalah."
+    },
+    {
+        "title": "AL GAZHALI TSABIT QEIS ARYANSA",
+        "author": "AL GAZHALI TSABIT QEIS ARYANSA",
+        "school": "SDN KALITIDU 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1396169148",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/207addf9-581f-4353-91ec-c25f740d93c9.png",
+        "description": "Simulasi bertani gandum ala tycoon dengan menu mulai dan tutorial: pemain membeli sembilan petak lahan, mencangkul, menanam bibit, menyiram, lalu memanen dengan sabit, memilih alat lewat tombol 1–5 dan klik mouse. Hasil panen menambah uang untuk membeli petak dan upgrade di toko, dan pemain menang ketika uang mencapai 1000."
+    },
+    {
+        "title": "MUHAMMAD AULIAN HIZAM",
+        "author": "MUHAMMAD AULIAN HIZAM",
+        "school": "SDN 1 PADANGAN",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1438755355",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/c2c3b427-26c2-47a6-a760-f0f50f8b3b41.png",
+        "description": "Gobo, karakter dalam animasi pendek bertema stroberi ini, muncul di dekat sebuah toples dan tiga tanaman stroberi, menyapa, lalu mengatakan sedang meletakkan stroberi. Proyeknya masih sederhana, tanpa interaksi pemain maupun skor."
+    },
+    {
+        "title": "SHIVA OCTAVIANI PUTRI",
+        "author": "SHIVA OCTAVIANI PUTRI",
+        "school": "SDN 1 PADANGAN",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1437771204",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/0f360234-a7a0-4b66-bd93-4bb83eab211d.png",
+        "description": "Dalam animasi pendek panen apel ini, Amon menyapa dan berkata sedang memetik apel, lalu berpindah ke beberapa titik di bawah dua pohon. Empat apel di pohon muncul dan hilang pada waktu berbeda untuk menggambarkan apel yang dipetik."
+    },
+    {
+        "title": "IKA INDAH PURNAMAWATI",
+        "author": "IKA INDAH PURNAMAWATI",
+        "school": "SDN KALITIDU 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1407886552",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/934b79a1-c551-4cf7-82b9-74b056e5ca9b.png",
+        "description": "Kuis pilihan ganda interaktif: pemain mengeklik satu dari empat pilihan jawaban pada tiap soal bergambar, dengan skor dan nomor soal tersimpan dalam variabel. Jawaban benar menghadirkan efek visual dan bunyi benar sebelum lanjut ke soal berikutnya, sedangkan jawaban salah membunyikan suara salah dan menonaktifkan pilihan itu."
+    },
+    {
+        "title": "SKYBIAN HARLIS ELNINO",
+        "author": "SKYBIAN HARLIS ELNINO",
+        "school": "SDN 1 PADANGAN",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1408214521",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/4196d49b-64b5-49af-b05a-9ec33faf6d78.png",
+        "description": "Tiga semangka di tanah bergantian berubah gambar dengan jeda waktu yang berbeda untuk memperlihatkan tahap pertumbuhannya. Animasi berlatar langit dan taman ini tidak melibatkan interaksi pemain."
+    },
+    {
+        "title": "MAHIRA HASNA KHAIRINA ROHMAT",
+        "author": "MAHIRA HASNA KHAIRINA ROHMAT",
+        "school": "SDN KALITIDU 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1398736413",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/ea6b039c-7e74-424c-bee0-b40c7d4e6a62.png",
+        "description": "Pemain merawat tanaman dengan membawa gelas air ke tanaman lalu mengeklik untuk menyiram; setiap siraman menambah skor 1. Tanaman berganti gambar semakin besar ketika skor melewati 4, 9, dan 14, sementara sprite waktu berganti gambar tiap 10 detik sebagai penanda waktu."
+    },
+    {
+        "title": "BERTHALYTA ARVANTY SUBIANTO",
+        "author": "BERTHALYTA ARVANTY SUBIANTO",
+        "school": "SDN GAYAM 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1437789363",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/786801d3-bc2b-4112-a8a7-58628df4ce2f.png",
+        "description": "Sebuah balon berganti kostum dan melayang dari satu tempat ke tempat lain di latar langit biru dengan jeda lima detik. Animasi sederhana ini tidak punya interaksi pemain maupun skor (isinya sama dengan Untitled-10)."
+    },
+    {
+        "title": "DD ROSYIDAH",
+        "author": "DD ROSYIDAH",
+        "school": "SDN GAYAM 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1437780955",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/e15baa8e-8948-4d25-8a06-8f1c099935ca.png",
+        "description": "Dua ikan terus berpindah ke posisi acak di latar bawah laut, dan salah satunya berganti kostum. Animasi bertema laut ini tidak memiliki interaksi pemain atau skor."
+    },
+    {
+        "title": "MUHAMMADASRAFZAHIRULADRIAN",
+        "author": "MUHAMMADASRAFZAHIRULADRIAN",
+        "school": "SDN GAYAM 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1437785140",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/94200680-dbec-4a10-990b-1d4b37a04f92.png",
+        "description": "Kucing digerakkan dengan panah kanan (maju 15 langkah) dan panah atas (mundur 15 langkah) di dasar layar untuk menangkap apel. Setiap apel yang tersentuh menambah skor 1 lalu berpindah ke posisi acak pada garis yang sama; permainan ini tanpa batas waktu."
+    },
+    {
+        "title": "DANIA ALYA PURNAMA",
+        "author": "DANIA ALYA PURNAMA",
+        "school": "SDN PURWOSARI 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1439244751",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/6551d082-f123-4d37-8eca-cb4241cdc935.png",
+        "description": "Simulasi berkebun semangka: kucing digerakkan dengan tombol panah mendekati dua semangka yang membesar lalu matang. Menekan spasi saat kucing menyentuh semangka matang memanennya (skor +1), sedangkan semangka yang dibiarkan terlalu lama berubah warna dan busuk."
+    },
+    {
+        "title": "KHAIRUNNISA NURIN MAULIDA",
+        "author": "KHAIRUNNISA NURIN MAULIDA",
+        "school": "SD NEGRI PURWOSARI 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1439244821",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/6d88e17b-512a-49e2-a321-74fc6374e8f3.png",
+        "description": "Berlatar “My Garden”, kucing digerakkan dengan tombol panah untuk memanen tiga semangka yang tumbuh dan matang bergantian. Tekan spasi saat menyentuh semangka matang untuk menambah skor 1; kalau dibiarkan terlalu lama, semangka berubah warna dan menjadi busuk."
+    },
+    {
+        "title": "NAILUL MUYASSAROH",
+        "author": "NAILUL MUYASSAROH",
+        "school": "SD NEGERI PURWOSARI 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1439237502",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/ecd93484-8ea3-49ee-a049-69f75609a1e5.png",
+        "description": "Ini game simulasi berkebun panen semangka di Scratch dengan latar kebun teh: kucing digerakkan dengan tombol panah untuk memanen tiga semangka yang tumbuh dan matang bergantian. Semangka matang dipanen dengan menekan spasi saat disentuh kucing (skor bertambah 1), sedangkan yang dibiarkan terlalu lama menjadi busuk."
+    },
+    {
+        "title": "ALFARIZQY RAMADHANA ANANTA",
+        "author": "ALFARIZQY RAMADHANA ANANTA",
+        "school": "SD KALITIDU1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1376847923",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/203a3459-be3d-4d0d-b95a-2fbd79325f39.png",
+        "description": "Suasana peternakan ditampilkan lewat induk ayam yang berganti kostum dan bergerak di latar pertanian, sementara anak ayam berganti gambar seakan sedang menetas. Tidak ada interaksi pemain."
+    },
+    {
+        "title": "SALSABILLA RIZKI NUR AINI",
+        "author": "SALSABILLA RIZKI NUR AINI",
+        "school": "SDN GAYAM 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1437775317",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/fe6303c0-562f-4e9f-bd56-33cfc3a71559.png",
+        "description": "Dua kucing terbang berganti kostum dan melaju berulang dari posisi acak di langit biru. Animasi sederhana ini tanpa interaksi pemain atau skor."
+    },
+    {
+        "title": "SULIS APRILIA MAHARANI KHUMAHIROH",
+        "author": "SULIS APRILIA MAHARANI KHUMAHIROH",
+        "school": "SDN GAYAM 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1437776830",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/c3e46242-0dbc-452f-9b55-835fe4497b87.png",
+        "description": "Gadis Petani digerakkan dengan tombol panah di latar “Kebunku” untuk mendekati dua semangka yang tumbuh dan matang. Spasi saat menyentuh semangka matang menambah skor, tetapi semangka yang terlambat dipanen menjadi busuk."
+    },
+    {
+        "title": "NABILA BILQIS RAMADHANI",
+        "author": "NABILA BILQIS RAMADHANI",
+        "school": "SDN PURWOSARI 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1439238064",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/f659f4b3-3383-4342-a051-01f68b452820.png",
+        "description": "Seekor monyet berganti kostum dan terus mengikuti kursor mouse, sedangkan beruang berpindah-pindah di dekat pohon. Proyek ini belum memiliki skor atau tujuan permainan."
+    },
+    {
+        "title": "ADIBA SHIKILA ATMARINI",
+        "author": "ADIBA SHIKILA ATMARINI",
+        "school": "SDN GAYAM 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1441576248",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/a4a0a74d-7b0c-45d0-9c2e-a8ddca7c8fd7.png",
+        "description": "Dua ikan meluncur berpindah-pindah tanpa henti di latar bawah laut. Animasi sederhana ini tidak punya interaksi pemain atau skor."
+    },
+    {
+        "title": "KHEYLA FEBBY ARIANTI",
+        "author": "KHEYLA FEBBY ARIANTI",
+        "school": "SDN GAYAM 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1437782481",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/8633f592-36ef-401b-af89-a83962f5c40b.png",
+        "description": "Satu karakter selalu mengikuti kursor mouse, sementara beruang berjalan dengan animasi beberapa kostum dan berpindah tempat secara berkala. Belum ada skor atau tujuan permainan."
+    },
+    {
+        "title": "NAURA KHOIRUN NISA",
+        "author": "NAURA KHOIRUN NISA",
+        "school": "SDN GAYAM 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1437788514",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/005221d0-0dd5-459f-ac97-d1870a8adda6.png",
+        "description": "Avery berjalan beberapa langkah lalu terus mengikuti kursor mouse di latar Jurassic. Proyek ini belum memiliki skor atau tujuan permainan."
+    },
+    {
+        "title": "MUHAMMAD NAZRIEL ALFATIH",
+        "author": "MUHAMMAD NAZRIEL ALFATIH",
+        "school": "SD KALITIDU 1",
+        "level": "SD",
+        "scratchUrl": "https://scratch.mit.edu/projects/1398731055",
+        "thumbnail": "https://roboguru-forum-cdn.ruangguru.com//image/412efe05-28fd-4e0d-ab1b-34374112c955.png",
+        "description": "Tera digerakkan di tanah, dan menekan tombol 1 menanam pohon baru sekaligus menyiramnya di latar matahari dan awan. Pohon yang membesar menambah variabel oksigen, dengan ukuran dan gambar pohon dipilih acak."
     }
 ]
     </script>
@@ -1185,11 +1572,11 @@
             const cards = matches.map(project => {
                 const card = el('article', 'project');
                 const thumb = playControl(project, 'thumb');
-                thumb.setAttribute('aria-label', 'Mainkan ' + project.title);
+                thumb.setAttribute('aria-label', 'Mainkan ' + project.author);
                 if (project.thumbnail) {
                     const image = el('img');
                     image.src = project.thumbnail;
-                    image.alt = 'Preview ' + project.title;
+                    image.alt = 'Preview ' + project.author;
                     image.loading = 'lazy';
                     thumb.append(image);
                 } else if (!project.scratchUrl) {
@@ -1199,22 +1586,17 @@
                     thumb.append(preview);
                 }
                 const body = el('div', 'project-body');
-                const byline = el('div', 'project-byline');
-                byline.append(el('p', 'author', project.scratchUrl ? project.school : project.author));
-                if (!project.scratchUrl && project.school) {
-                    byline.append(el('p', 'school', project.school));
-                }
-                body.append(el('span', 'kind', kind(project)), el('h3', '', project.title), byline);
+                body.append(
+                    el('span', 'kind', kind(project)),
+                    el('h3', '', project.author),
+                    el('p', 'school', project.school)
+                );
                 if (project.description) {
-                    const readMore = el('button', 'read-more', 'Read more');
-                    readMore.type = 'button';
-                    readMore.setAttribute('aria-haspopup', 'dialog');
-                    readMore.onclick = () => {
-                        $('description-title').textContent = project.title;
-                        $('description-text').textContent = project.description;
-                        $('description-dialog').showModal();
-                    };
-                    body.append(el('p', 'description description-preview', project.description), readMore);
+                    const description = el('div', 'description', project.description);
+                    description.tabIndex = 0;
+                    description.setAttribute('role', 'region');
+                    description.setAttribute('aria-label', 'Deskripsi ' + project.author);
+                    body.append(description);
                 }
                 const actions = el('div', 'project-actions');
                 actions.append(playControl(project, 'play', '▶ Mainkan'));
@@ -1225,7 +1607,7 @@
             });
             $('grid').replaceChildren(...(cards.length ? cards : [el('div', 'empty', 'Tidak ada project.')]));
         }
-        function loadFrame() { if (!activeProject) return; const url = getEmbedURL(activeProject); const f = el('iframe'); f.title = 'Pyroom — ' + activeProject.title; f.referrerPolicy = 'no-referrer'; f.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-modals allow-forms allow-downloads'); f.src = url; $('frame').replaceChildren(f); }
+        function loadFrame() { if (!activeProject) return; const url = getEmbedURL(activeProject); const f = el('iframe'); f.title = 'Pyroom — ' + activeProject.author; f.referrerPolicy = 'no-referrer'; f.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-modals allow-forms allow-downloads'); f.src = url; $('frame').replaceChildren(f); }
         function openProject(p, trigger) { activeProject = p; lastTrigger = trigger; if (!$('player').open) $('player').showModal(); document.body.style.overflow = 'hidden'; loadFrame(); }
         $('close').onclick = () => $('player').close(); $('player').addEventListener('close', () => { $('frame').replaceChildren(); activeProject = null; document.body.style.overflow = ''; if (lastTrigger) lastTrigger.focus(); }); $('search').addEventListener('input', renderGrid);
         renderFilters(); renderGrid();
